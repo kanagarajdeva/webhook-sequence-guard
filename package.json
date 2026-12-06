@@ -1,6 +1,6 @@
 {
   "name": "webhook-sequence-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A lightweight state machine to reject out-of-order webhooks.",
   "main": "index.js",
   "types": "index.d.ts",
