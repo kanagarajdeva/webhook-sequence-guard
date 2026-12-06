@@ -1,0 +1,21 @@
+k{
+  "name": "webhook-sequence-guard",
+  "version": "0.1.0",
+  "description": "A lightweight state machine to reject out-of-order webhooks.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "webhook",
+    "state-machine",
+    "payment",
+    "sequence",
+    "out-of-order"
+  ],
+  "author": "Deepasri Kanagaraj",  "license": "
