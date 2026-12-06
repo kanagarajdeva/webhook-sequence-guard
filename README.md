@@ -1,3 +1,5 @@
+![Node.js CI](https://github.com/kanagarajdeva/webhook-sequence-guard/actions/workflows/test.yml/badge.svg)
+
 # webhook-sequence-guard
 
 A lightweight state machine to reject out-of-order webhooks.
